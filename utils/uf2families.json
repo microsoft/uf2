@@ -398,5 +398,85 @@
         "id": "0xf4b47471",
         "short_name": "Adaboot",
         "description": "Adafruit maintained MCUboot+UF2 bootloader that manages board checks using extension tags"
+    },
+    {
+        "id": "0x018a38e2",
+        "short_name": "CH32X03X",
+        "description": "WCH CH32X033 and CH32X035"
+    },
+    {
+        "id": "0x04787234",
+        "short_name": "CH564",
+        "description": "WCH CH564"
+    },
+    {
+        "id": "0x18be64b1",
+        "short_name": "CH32L103_M103",
+        "description": "WCH CH32L103 and CH32M103"
+    },
+    {
+        "id": "0x1dff490f",
+        "short_name": "CH570_572",
+        "description": "WCH CH570 and CH572 (USB-device variants)"
+    },
+    {
+        "id": "0x2b0429bd",
+        "short_name": "CH571_573",
+        "description": "WCH CH571 and CH573 (USB-device variants)"
+    },
+    {
+        "id": "0x36926a59",
+        "short_name": "CH584_585",
+        "description": "WCH CH584 and CH585"
+    },
+    {
+        "id": "0x5bf6646b",
+        "short_name": "CH581_583",
+        "description": "WCH CH581, CH582 and CH583"
+    },
+    {
+        "id": "0x5e140420",
+        "short_name": "CH32M030",
+        "description": "WCH CH32M030"
+    },
+    {
+        "id": "0x810cff0e",
+        "short_name": "CH591_592",
+        "description": "WCH CH591 and CH592"
+    },
+    {
+        "id": "0x856c45a5",
+        "short_name": "CH643",
+        "description": "WCH CH643"
+    },
+    {
+        "id": "0x96bf11f3",
+        "short_name": "CH32V103",
+        "description": "WCH CH32V103"
+    },
+    {
+        "id": "0xa7d2b549",
+        "short_name": "CH32H41X",
+        "description": "WCH CH32H415, CH32H416 and CH32H417"
+    },
+    {
+        "id": "0xbb464455",
+        "short_name": "CH565_569",
+        "description": "WCH CH565 and CH569"
+    },
+    {
+        "id": "0xd5d40cfb",
+        "short_name": "CH595",
+        "description": "WCH CH595"
+    },
+    {
+        "id": "0xd7c93d15",
+        "short_name": "CH32X3X5",
+        "description": "WCH CH32X305 and CH32X315"
+    },
+    {
+        "id": "0xdb2fa938",
+        "short_name": "CH586_587",
+        "description": "WCH CH586 and CH587"
     }
 ]
